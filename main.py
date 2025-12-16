@@ -1,5 +1,5 @@
 from asphalt_road import AsphaltRoad
-from vehicle import Car, Track
+from vehicle import Car, Track # Added imports of the Car and Track classes from vehicle.py.
 
 if __name__ == "__main__":
     asphalt_road = AsphaltRoad()

@@ -16,4 +16,4 @@ class AsphaltRoad:
 
     def print_vehicle_remaining_fuels(self):
         for vehicle in self.vehicles:
-            print(f"Vehicle remaining fuel: {vehicle.remaining_fuel()}") 
+            print(f"Vehicle remaining fuel: {vehicle.remaining_fuel()}")

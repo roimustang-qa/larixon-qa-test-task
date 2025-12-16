@@ -13,6 +13,8 @@ class Vehicle(ABC):
     def remaining_fuel(self) -> float:
         pass
 
+# Added the Car class
+
 class Car:
     def __init__(self, fuel_consumption_per_100km: float):
         self.consumption = fuel_consumption_per_100km
@@ -30,6 +32,7 @@ class Car:
     def remaining_fuel(self) -> float:
         return self.fuel
 
+# Added the Track class
 
 class Track:
     def __init__(self, fuel_consumption_per_trailer: float, trailers: int):
